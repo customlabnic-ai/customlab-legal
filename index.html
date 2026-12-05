@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom Lab — Legal</title>
+<style>
+  :root { --navy:#001044; --ink:#0b1220; --muted:#5b6478; --line:#e4e7ef; --bg:#ffffff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  .wrap { max-width:760px; margin:0 auto; padding:56px 24px 96px; }
+  header.top { display:flex; align-items:center; gap:14px; margin-bottom:40px; }
+  .mark { width:44px; height:44px; flex:none; }
+  .brand { font-weight:700; letter-spacing:.14em; font-size:13px; text-transform:uppercase; color:var(--navy); }
+  .brand small { display:block; font-weight:400; letter-spacing:.02em; text-transform:none;
+    font-size:12px; color:var(--muted); }
+  h1 { font-size:30px; line-height:1.25; margin:0 0 6px; color:var(--navy); letter-spacing:-.01em; }
+  .lead { color:var(--muted); margin:0 0 36px; }
+  .cards { display:grid; gap:14px; grid-template-columns:1fr; }
+  @media (min-width:620px) { .cards { grid-template-columns:1fr 1fr; } }
+  a.card { display:block; padding:22px 20px; border:1px solid var(--line); border-radius:14px;
+    text-decoration:none; color:var(--ink); transition:border-color .15s, transform .15s; }
+  a.card:hover { border-color:var(--navy); transform:translateY(-1px); }
+  a.card strong { display:block; color:var(--navy); font-size:17px; margin-bottom:4px; }
+  a.card span { color:var(--muted); font-size:14px; }
+  footer { margin-top:56px; padding-top:22px; border-top:1px solid var(--line);
+    color:var(--muted); font-size:13px; }
+  footer a { color:var(--navy); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <svg class="mark" viewBox="0 0 44 44" aria-hidden="true">
+      <path d="M22 3a19 19 0 1 0 0 38" fill="none" stroke="#001044" stroke-width="4" stroke-linecap="round"/>
+      <path d="M30 3v32h9" fill="none" stroke="#001044" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M22 15c4 3.2 4 12.6 0 14-4-1.4-4-10.8 0-14z" fill="#001044"/>
+    </svg>
+    <div class="brand">Custom Lab <small>Nagarote, Nicaragua</small></div>
+  </header>
+
+  <h1>Legal</h1>
+  <p class="lead">Documentos legales de la aplicación <strong>Custom Lab</strong> para TikTok.</p>
+
+  <div class="cards">
+    <a class="card" href="terminos.html">
+      <strong>Términos del servicio</strong>
+      <span>Qué hace la app, uso aceptable y responsabilidad.</span>
+    </a>
+    <a class="card" href="privacidad.html">
+      <strong>Política de privacidad</strong>
+      <span>Qué datos de TikTok se leen y cómo se guardan.</span>
+    </a>
+    <a class="card" href="terminos.html#en">
+      <strong>Terms of Service</strong>
+      <span>English version.</span>
+    </a>
+    <a class="card" href="privacidad.html#en">
+      <strong>Privacy Policy</strong>
+      <span>English version.</span>
+    </a>
+  </div>
+
+  <footer>
+    Custom Lab — Nagarote, Nicaragua · WhatsApp <a href="https://wa.me/50576716771">7671-6771</a><br>
+    Última actualización: 2026.
+  </footer>
+</div>
+</body>
+</html>
